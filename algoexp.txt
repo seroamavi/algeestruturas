@@ -3,6 +3,7 @@
 Os dados foram obtidos de forma simples, por meio de cópia e colagem direta da página fornecida, sendo posteriormente organizados em um formato adequado para leitura no Python.
 
 No desenvolvimento do código, foram implementadas funcionalidades para calcular o número total de matrículas e identificar o maior nome presente na lista de dados.
+e também tirei duplicatas.
 
 Durante a execução do trabalho, uma das principais dificuldades encontradas foi o desempenho no processamento de listas utilizando estruturas de repetição como o `for`, que se mostrou relativamente lento em alguns momentos.
 
