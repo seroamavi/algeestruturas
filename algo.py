@@ -29,5 +29,5 @@ for h in sem_duplicatas:
     if matr == h[0]:
         print(f"O nome do aluno é: {h[1]}")
 print(sem_duplicatas)
-print(f"Existem {len(sem_duplicatas) - 1} matrículas no sistema")
+print(f"Existem {len(sem_duplicatas) - 1} alunos ativos no sistema")
 print(f"O maior nome é {nomezao}!! O ganhador!!")
